@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lập lịch ôn tập tới ngày thi | Phương pháp học tập hiệu quả</title>
+<meta name="description" content="Công cụ lập lịch ôn tập miễn phí: nhập ngày thi và danh sách chủ đề để nhận lịch học mới, tự kiểm tra và ôn phần còn sai theo khoảng cách giãn dần.">
+<link rel="canonical" href="https://bitlog.click/cong-cu/lich-on-tap/">
+<link rel="stylesheet" href="/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1934454305970765" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="/">Phương pháp học tập hiệu quả</a>
+<nav><a href="/">Trang chủ</a><a href="/tap-trung/">Tập trung</a><a href="/ghi-chep/">Ghi chép</a><a href="/ghi-nho-lau/">Ghi nhớ lâu</a><a href="/hieu-sau/">Hiểu sâu</a><a href="/cong-cu/">Công cụ</a><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a></nav>
+</header>
+<main>
+<h1>Lập lịch ôn tập tới ngày thi</h1>
+<p>Công cụ này chia các chủ đề bạn cần ôn thành những buổi học mới, buổi tự kiểm tra và buổi ôn phần còn sai, xếp giãn dần từ ngày bắt đầu tới trước ngày thi. Ngày thi không bị xếp buổi học nào; buổi cuối cùng dành cho kiểm tra thử và vá phần yếu, không học kiến thức mới.</p>
+<figure><img src="/anh/cong-cu-lich-on.svg" alt="Sơ đồ bốn chặng ôn tập: học mới ngày đầu, tự kiểm tra sau 1–2 ngày, ôn chỗ sai sau 4–7 ngày, thi thử trước ngày thi"><figcaption>Thứ tự một vòng ôn: học mới, tự kiểm tra, ôn chỗ sai, thi thử.</figcaption></figure>
+<div class="tool" id="tool-lich">
+<label for="ngay-bat-dau">Ngày bắt đầu ôn</label>
+<input type="date" id="ngay-bat-dau">
+<label for="ngay-thi">Ngày thi (hoặc ngày kiểm tra)</label>
+<input type="date" id="ngay-thi">
+<label for="chu-de">Danh sách chủ đề, mỗi chủ đề một dòng</label>
+<textarea id="chu-de" rows="6">Hàm số bậc hai
+Phương trình lượng giác
+Dãy số và cấp số
+Giới hạn của hàm số</textarea>
+<div class="row">
+<div><label for="phut-buoi">Số phút cho mỗi buổi ôn</label>
+<input type="number" id="phut-buoi" value="45" min="10" max="240" step="5"></div>
+<div><label for="buoi-ngay">Số buổi tối đa mỗi ngày</label>
+<input type="number" id="buoi-ngay" value="2" min="1" max="6" step="1"></div>
+</div>
+<button type="button" id="tao-lich">Tạo lịch ôn</button>
+<button type="button" class="secondary" id="in-lich">In lịch</button>
+<div class="result" id="ket-qua-lich" aria-live="polite"><p>Điền ngày bắt đầu, ngày thi rồi bấm “Tạo lịch ôn”. Ví dụ có sẵn trong ô chủ đề là 4 chủ đề Toán; thay bằng chủ đề của bạn.</p></div>
+</div>
+<h2>Cách lịch được xếp</h2>
+<p>Mỗi chủ đề đi qua tối đa bốn lượt chạm: học mới, tự kiểm tra sau khoảng 1–2 ngày, ôn phần còn sai sau khoảng 4–7 ngày, rồi một lượt kiểm tra thử gộp chung ở cuối. Khi thời gian còn ít, các lượt chạm bị nén lại nhưng thứ tự vẫn giữ nguyên: tự kiểm tra luôn đứng trước buổi mở sách ôn lại, vì nhớ lại từ trí nhớ mới là phần tạo ra trí nhớ bền. Khi thời gian còn nhiều, khoảng cách giữa các lượt được kéo dài thay vì dồn thêm buổi vào cùng một ngày.</p>
+<table>
+<thead><tr><th>Thời gian còn lại</th><th>Cách xếp</th><th>Điều cần tránh</th></tr></thead>
+<tbody>
+<tr><td>Dưới 3 ngày</td><td>Chỉ giữ học mới phần cốt lõi + tự kiểm tra + thi thử ngắn</td><td>Học thêm chủ đề ngoài đề cương</td></tr>
+<tr><td>3–7 ngày</td><td>Mỗi chủ đề 3 lượt chạm, buổi cuối thi thử</td><td>Đọc lại toàn bộ vở thay cho tự kiểm tra</td></tr>
+<tr><td>8–21 ngày</td><td>Đủ 4 lượt chạm, khoảng cách giãn dần</td><td>Dồn hết buổi học mới vào tuần đầu</td></tr>
+<tr><td>Trên 21 ngày</td><td>Thêm vòng ôn thứ hai cho chủ đề yếu nhất</td><td>Tăng số buổi mỗi ngày thay vì kéo dài lịch</td></tr>
+</tbody>
+</table>
+<h2>Ví dụ đọc kết quả</h2>
+<p>Giả sử bạn bắt đầu ôn ngày 1, thi ngày 15, có 4 chủ đề, mỗi buổi 45 phút và tối đa 2 buổi mỗi ngày. Lịch tạo ra sẽ học mới 4 chủ đề trong hai ngày đầu, tự kiểm tra từng chủ đề vào ngày thứ 3–4, ôn phần sai vào ngày thứ 7–8, và dành buổi cuối, ngay trước ngày thi, cho kiểm tra thử cùng việc vá lỗi. Nếu một ngày nào đó bị dồn quá số buổi tối đa, công cụ báo rõ ngày quá tải để bạn giảm chủ đề hoặc tăng số buổi, thay vì lặng lẽ xếp một lịch không làm nổi.</p>
+<h2>Khi lịch tạo ra không vừa</h2>
+<ul>
+<li>Quá tải nhiều ngày: giảm số chủ đề theo đề cương thi, hoặc bắt đầu sớm hơn; đừng tăng buổi mỗi ngày lên mức bạn chưa từng duy trì được.</li>
+<li>Một chủ đề khó hơn hẳn các chủ đề còn lại: tách nó thành hai dòng riêng để nó nhận gấp đôi số buổi.</li>
+<li>Đã học chắc một phần: bỏ chủ đề đó khỏi danh sách, chỉ giữ phần còn yếu; lịch ôn không cần công bằng giữa các chủ đề.</li>
+</ul>
+<p>Nguyên tắc nền được trình bày trong <a href="/ghi-nho-lau/lap-lai-ngat-quang-chong-quen/">Lặp lại ngắt quãng: ôn lại đúng lúc để chống quên</a> và <a href="/ghi-nho-lau/on-tap-dem-nguoc-tu-ngay-thi/">Ôn tập đếm ngược từ ngày thi</a>. Muốn ghi tay, dùng <a href="/mau-lich-on-lap-lai-ngat-quang/">mẫu lịch ôn in được</a>.</p>
+<h2>Nguồn tham khảo</h2>
+<ul>
+<li>Đại học Carnegie Mellon, “Spaced Practice”: <a href="https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/spacedopractice/index.html" rel="noopener noreferrer">https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/spacedopractice/index.html</a></li>
+<li>Đại học Carnegie Mellon, “Retrieval Practice”: <a href="https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/retrievalpractice/index.html" rel="noopener noreferrer">https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/retrievalpractice/index.html</a></li>
+<li>Cepeda và cộng sự (2006), tổng quan về ôn giãn cách, Psychological Bulletin: <a href="https://www.yorku.ca/ncepeda/publications/CPVWR2006.html" rel="noopener noreferrer">https://www.yorku.ca/ncepeda/publications/CPVWR2006.html</a></li>
+</ul>
+<p>Cập nhật: 30/12/2026.</p>
+<script>
+function fmtDate(d){return d.toLocaleDateString('vi-VN',{weekday:'short',day:'2-digit',month:'2-digit',year:'numeric'});}
+function addDays(d,n){var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);return x;}
+function taoLich(){
+  var out=document.getElementById('ket-qua-lich');
+  var s=document.getElementById('ngay-bat-dau').value, e=document.getElementById('ngay-thi').value;
+  var topics=document.getElementById('chu-de').value.split('\n').map(function(x){return x.trim();}).filter(Boolean);
+  var mins=Math.max(10,parseInt(document.getElementById('phut-buoi').value,10)||45);
+  var perDay=Math.max(1,parseInt(document.getElementById('buoi-ngay').value,10)||2);
+  if(!s||!e){out.innerHTML='<p class="warn">Hãy chọn cả ngày bắt đầu và ngày thi.</p>';return;}
+  var start=new Date(s+'T00:00:00'), exam=new Date(e+'T00:00:00');
+  var span=Math.round((exam-start)/86400000);
+  if(span<1){out.innerHTML='<p class="warn">Ngày thi phải sau ngày bắt đầu ít nhất 1 ngày.</p>';return;}
+  if(!topics.length){out.innerHTML='<p class="warn">Hãy nhập ít nhất một chủ đề, mỗi chủ đề một dòng.</p>';return;}
+  var lastDay=span-1;
+  var gaps = span>=8 ? [0,2,6] : (span>=4 ? [0,1,3] : [0,1]);
+  var labels=['Học mới','Tự kiểm tra (gấp sách)','Ôn phần còn sai'];
+  var sessions=[];
+  topics.forEach(function(topic,i){
+    var first=Math.min(lastDay, Math.floor(i/perDay));
+    gaps.forEach(function(g,k){
+      var day=Math.min(lastDay, first+g);
+      sessions.push({day:day,topic:topic,kind:labels[k],mins:mins});
+    });
+  });
+  if(span>=3){sessions.push({day:lastDay,topic:'Toàn bộ chủ đề',kind:'Kiểm tra thử + vá phần yếu',mins:mins});}
+  sessions.sort(function(a,b){return a.day-b.day;});
+  var byDay={};
+  sessions.forEach(function(x){(byDay[x.day]=byDay[x.day]||[]).push(x);});
+  var overloaded=Object.keys(byDay).filter(function(d){return byDay[d].length>perDay;});
+  var rows=sessions.map(function(x){
+    return '<tr><td>'+fmtDate(addDays(start,x.day))+'</td><td>'+x.topic.replace(/</g,'&lt;')+'</td><td>'+x.kind+'</td><td>'+x.mins+' phút</td></tr>';
+  }).join('');
+  var total=sessions.length*mins;
+  var html='<p><strong>'+sessions.length+' buổi</strong> · tổng '+total+' phút ('+(total/60).toFixed(1).replace('.',',')+' giờ) · thi ngày '+fmtDate(exam)+'.</p>';
+  if(overloaded.length){html+='<p class="warn">Có '+overloaded.length+' ngày vượt quá '+perDay+' buổi/ngày. Hãy giảm chủ đề, tách bớt sang đợt ôn khác hoặc tăng số buổi mỗi ngày nếu bạn thật sự duy trì được.</p>';}
+  html+='<table><thead><tr><th>Ngày</th><th>Chủ đề</th><th>Việc làm</th><th>Thời lượng</th></tr></thead><tbody>'+rows+'</tbody></table>';
+  html+='<p>Buổi tự kiểm tra: gấp sách, viết hoặc nói lại những gì nhớ được rồi mới mở đáp án sửa. Đánh dấu phần sai để buổi ôn tiếp theo chỉ tập trung vào đó.</p>';
+  out.innerHTML=html;
+}
+document.getElementById('tao-lich').addEventListener('click',taoLich);
+document.getElementById('in-lich').addEventListener('click',function(){window.print();});
+(function(){var t=new Date();var iso=function(d){var p=function(n){return (n<10?'0':'')+n;};return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());};
+document.getElementById('ngay-bat-dau').value=iso(t);
+document.getElementById('ngay-thi').value=iso(addDays(t,14));})();
+</script>
+</main>
+<footer>
+<p><a href="/cong-cu/">Công cụ học tập</a> · <a href="/gioi-thieu/">Giới thiệu</a> · <a href="/lien-he/">Liên hệ</a> · <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a> · <a href="/tac-gia/">Tác giả</a></p>
+<p>Phương pháp học tập hiệu quả — viết cho học sinh THCS–THPT và sinh viên.</p>
+</footer>
+</body>
+</html>

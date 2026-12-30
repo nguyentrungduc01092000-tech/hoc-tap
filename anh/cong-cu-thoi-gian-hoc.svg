@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Chia thời gian học thành chặng tập trung và nghỉ">
+<rect width="760" height="300" fill="#f0fdf4"/><text x="380" y="42" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#14532d">Đếm cả giờ nghỉ khi xếp một buổi học</text>
+<g font-family="sans-serif" font-size="17" text-anchor="middle">
+<rect x="50" y="110" width="190" height="80" rx="12" fill="#14532d"/><text x="145" y="145" fill="#fff" font-weight="700">Tập trung</text><text x="145" y="170" fill="#fff">25–50 phút</text>
+<rect x="260" y="110" width="110" height="80" rx="12" fill="#bbf7d0"/><text x="315" y="145" fill="#14532d" font-weight="700">Nghỉ</text><text x="315" y="170" fill="#14532d">5–10 phút</text>
+<rect x="390" y="110" width="190" height="80" rx="12" fill="#16a34a"/><text x="485" y="145" fill="#fff" font-weight="700">Tập trung</text><text x="485" y="170" fill="#fff">chặng tiếp</text>
+<rect x="600" y="110" width="110" height="80" rx="12" fill="#fef9c3"/><text x="655" y="145" fill="#713f12" font-weight="700">Nghỉ dài</text><text x="655" y="170" fill="#713f12">sau 4 chặng</text>
+</g><text x="380" y="250" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#374151">Tổng thời gian trên lịch luôn dài hơn tổng phút tập trung thuần túy.</text></svg>

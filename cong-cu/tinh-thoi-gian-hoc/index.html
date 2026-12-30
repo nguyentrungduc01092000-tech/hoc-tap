@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tính thời gian học cần thiết | Phương pháp học tập hiệu quả</title>
+<meta name="description" content="Công cụ tính thời gian học miễn phí: đổi số trang, bài tập hoặc thẻ ghi nhớ thành số chặng tập trung, giờ nghỉ và số ngày cần thiết.">
+<link rel="canonical" href="https://bitlog.click/cong-cu/tinh-thoi-gian-hoc/">
+<link rel="stylesheet" href="/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1934454305970765" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+<a class="brand" href="/">Phương pháp học tập hiệu quả</a>
+<nav><a href="/">Trang chủ</a><a href="/tap-trung/">Tập trung</a><a href="/ghi-chep/">Ghi chép</a><a href="/ghi-nho-lau/">Ghi nhớ lâu</a><a href="/hieu-sau/">Hiểu sâu</a><a href="/cong-cu/">Công cụ</a><a href="/gioi-thieu/">Giới thiệu</a><a href="/lien-he/">Liên hệ</a></nav>
+</header>
+<main>
+<h1>Tính thời gian học cần thiết</h1>
+<p>“Còn 200 trang nữa” chưa nói lên điều gì cho tới khi đổi nó thành buổi học. Công cụ này đổi khối lượng việc của bạn — số trang, số bài tập, số thẻ ghi nhớ hay số đề cần làm — thành tổng phút tập trung, số chặng học, giờ nghỉ đi kèm và số ngày cần thiết theo quỹ thời gian mỗi ngày của bạn.</p>
+<figure><img src="/anh/cong-cu-thoi-gian-hoc.svg" alt="Sơ đồ một buổi học gồm chặng tập trung 25–50 phút, nghỉ 5–10 phút, chặng tiếp theo và nghỉ dài sau bốn chặng"><figcaption>Thời gian trên lịch gồm cả giờ nghỉ, không chỉ phút tập trung.</figcaption></figure>
+<div class="tool" id="tool-thoi-gian">
+<div class="row">
+<div><label for="so-luong">Khối lượng việc (trang / bài / thẻ / đề)</label>
+<input type="number" id="so-luong" value="120" min="1" step="1"></div>
+<div><label for="phut-don-vi">Số phút cho mỗi đơn vị việc</label>
+<input type="number" id="phut-don-vi" value="4" min="0.5" step="0.5"></div>
+</div>
+<div class="row">
+<div><label for="phut-chang">Một chặng tập trung (phút)</label>
+<input type="number" id="phut-chang" value="25" min="10" max="90" step="5"></div>
+<div><label for="phut-nghi">Nghỉ giữa hai chặng (phút)</label>
+<input type="number" id="phut-nghi" value="5" min="0" max="30" step="1"></div>
+</div>
+<div class="row">
+<div><label for="chang-ngay">Số chặng học được mỗi ngày</label>
+<input type="number" id="chang-ngay" value="4" min="1" max="16" step="1"></div>
+<div><label for="du-phong">Dự phòng cho phần khó (%)</label>
+<input type="number" id="du-phong" value="20" min="0" max="100" step="5"></div>
+</div>
+<button type="button" id="tinh-thoi-gian">Tính thời gian</button>
+<div class="result" id="ket-qua-thoi-gian" aria-live="polite"><p>Ví dụ có sẵn: 120 đơn vị việc, mỗi đơn vị 4 phút. Bấm “Tính thời gian” để xem kết quả, rồi thay bằng số của bạn.</p></div>
+</div>
+<h2>Ước lượng tốc độ của chính bạn</h2>
+<p>Con số quyết định kết quả không phải khối lượng việc mà là số phút cho mỗi đơn vị. Cách đo đáng tin nhất: bấm giờ làm thử 10 đơn vị trong điều kiện học thật, lấy tổng phút chia cho 10. Đừng dùng tốc độ của ngày học hăng nhất; hãy dùng tốc độ của một buổi bình thường, vì lịch phải sống sót qua cả những ngày bình thường. Phần dự phòng 20% có sẵn trong công cụ dành cho những đoạn khó bất ngờ, bài tập kẹt và việc phải tra lại kiến thức cũ.</p>
+<table>
+<thead><tr><th>Loại việc</th><th>Cách đo thử</th><th>Lưu ý khi nhập</th></tr></thead>
+<tbody>
+<tr><td>Đọc giáo trình</td><td>Đọc và ghi chú 5 trang, bấm giờ</td><td>Trang có hình/bảng thường chậm hơn trang chữ</td></tr>
+<tr><td>Làm bài tập</td><td>Làm 5 bài cùng dạng, gồm cả chữa sai</td><td>Tính cả thời gian chữa, không chỉ thời gian làm</td></tr>
+<tr><td>Thẻ ghi nhớ</td><td>Ôn 30 thẻ, đếm số thẻ phải xem đáp án</td><td>Thẻ sai sẽ quay lại nhiều lần, tăng dự phòng</td></tr>
+<tr><td>Làm đề thi thử</td><td>Một đề trọn vẹn theo giờ thi thật</td><td>Cộng thêm một buổi riêng để chấm và vá lỗi</td></tr>
+</tbody>
+</table>
+<h2>Đọc kết quả và quyết định</h2>
+<p>Kết quả cho ba con số cần so với nhau: tổng giờ tập trung, số ngày cần thiết và ngày hoàn thành dự kiến nếu bắt đầu hôm nay. Nếu ngày hoàn thành nằm sau ngày thi, bạn có đúng ba lựa chọn thật: tăng số chặng mỗi ngày tới mức còn duy trì được, cắt khối lượng theo đề cương, hoặc chấp nhận học phần cốt lõi trước và phần còn lại chỉ khi còn giờ. Kéo dài chặng tập trung vô hạn không nằm trong danh sách, vì sau một ngưỡng, phút ngồi thêm không còn là phút học.</p>
+<p>Ví dụ: 120 trang, mỗi trang 4 phút, dự phòng 20% cho ra 576 phút tập trung, tức 24 chặng 25 phút (chặng cuối có thể ngắn hơn). Với 4 chặng mỗi ngày, việc này cần 6 ngày học, và tổng thời gian trên lịch dài hơn 576 phút vì còn giờ nghỉ giữa các chặng. Nếu kỳ thi chỉ còn 4 ngày, kết quả này nói thẳng rằng cần 6 chặng mỗi ngày hoặc cắt khoảng một phần ba khối lượng.</p>
+<h2>Câu hỏi thường gặp</h2>
+<h3>Chặng 25 phút có bắt buộc không?</h3>
+<p>Không. 25 phút là điểm khởi đầu của phương pháp Pomodoro; nhiều người hợp với chặng 40–50 phút khi làm bài tập dài. Điều quan trọng là chặng có điểm dừng rõ ràng và giờ nghỉ thật sự rời khỏi bàn học, thay vì lướt điện thoại ngay tại chỗ.</p>
+<h3>Vì sao phải tính giờ nghỉ vào lịch?</h3>
+<p>Vì buổi học chiếm chỗ trên lịch của bạn bằng tổng thời gian, không phải bằng phút tập trung thuần túy. Bốn chặng 25 phút kèm ba lần nghỉ 5 phút chiếm 115 phút trên lịch; xếp lịch theo con số 100 phút sẽ làm mọi việc phía sau bị trễ dần.</p>
+<h3>Kết quả có tính thời gian ôn lại không?</h3>
+<p>Chưa. Công cụ tính một lượt xử lý khối lượng việc. Muốn nhớ lâu, cộng thêm các buổi tự kiểm tra bằng <a href="/cong-cu/lich-on-tap/">công cụ lập lịch ôn tập</a>, hoặc tăng phần dự phòng nếu khối lượng việc chủ yếu là kiến thức phải thuộc.</p>
+<p>Cách chia buổi học được trình bày trong <a href="/tap-trung/phuong-phap-pomodoro-25-phut-tap-trung/">Phương pháp Pomodoro đúng cách: 25 phút tập trung, 5 phút nghỉ</a> và <a href="/tap-trung/quan-ly-thoi-gian-hoc-bang-lich-khoi/">Quản lý thời gian học bằng lịch khối</a>.</p>
+<h2>Nguồn tham khảo</h2>
+<ul>
+<li>Trung tâm Tài nguyên Học thuật, Đại học Duke, “Pomodoro Technique”: <a href="https://arc.duke.edu/pomodoro-technique/" rel="noopener noreferrer">https://arc.duke.edu/pomodoro-technique/</a></li>
+<li>Francesco Cirillo, “What is The Pomodoro® Technique”: <a href="https://www.pomodorotechnique.com/what-is-the-pomodoro-technique/" rel="noopener noreferrer">https://www.pomodorotechnique.com/what-is-the-pomodoro-technique/</a></li>
+</ul>
+<p>Cập nhật: 30/12/2026.</p>
+<script>
+function tinhThoiGian(){
+  var out=document.getElementById('ket-qua-thoi-gian');
+  var qty=parseFloat(document.getElementById('so-luong').value);
+  var per=parseFloat(document.getElementById('phut-don-vi').value);
+  var focus=parseFloat(document.getElementById('phut-chang').value);
+  var rest=parseFloat(document.getElementById('phut-nghi').value);
+  var perDay=parseInt(document.getElementById('chang-ngay').value,10);
+  var buffer=parseFloat(document.getElementById('du-phong').value);
+  if(!(qty>0&&per>0&&focus>0&&perDay>0)){out.innerHTML='<p class="warn">Hãy nhập số dương cho khối lượng việc, phút mỗi đơn vị, độ dài chặng và số chặng mỗi ngày.</p>';return;}
+  rest=isNaN(rest)?0:rest; buffer=isNaN(buffer)?0:buffer;
+  var focusMins=qty*per*(1+buffer/100);
+  var sessions=Math.ceil(focusMins/focus);
+  var breaks=Math.max(0,sessions-1);
+  var calendarMins=focusMins+breaks*rest;
+  var days=Math.ceil(sessions/perDay);
+  var finish=new Date(); finish.setDate(finish.getDate()+days-1);
+  var fmt=function(n){return n.toLocaleString('vi-VN',{maximumFractionDigits:1});};
+  var html='<table><tbody>'
+    +'<tr><th>Tổng phút tập trung (đã gồm dự phòng '+fmt(buffer)+'%)</th><td>'+fmt(focusMins)+' phút ('+fmt(focusMins/60)+' giờ)</td></tr>'
+    +'<tr><th>Số chặng '+fmt(focus)+' phút</th><td>'+sessions+' chặng</td></tr>'
+    +'<tr><th>Giờ nghỉ giữa các chặng</th><td>'+fmt(breaks*rest)+' phút</td></tr>'
+    +'<tr><th>Tổng thời gian trên lịch</th><td>'+fmt(calendarMins)+' phút ('+fmt(calendarMins/60)+' giờ)</td></tr>'
+    +'<tr><th>Với '+perDay+' chặng mỗi ngày</th><td>'+days+' ngày học, xong dự kiến '+finish.toLocaleDateString('vi-VN',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'})+'</td></tr>'
+    +'</tbody></table>';
+  if(perDay*focus>360){html+='<p class="warn">Quỹ học mỗi ngày đang trên 6 giờ tập trung thuần túy. Hãy kiểm tra lại xem mức này có duy trì được nhiều ngày liên tiếp không, hay cần cắt khối lượng việc.</p>';}
+  html+='<p>Sau buổi đầu tiên, so tốc độ thật với số phút mỗi đơn vị bạn đã nhập và tính lại nếu lệch nhiều.</p>';
+  out.innerHTML=html;
+}
+document.getElementById('tinh-thoi-gian').addEventListener('click',tinhThoiGian);
+</script>
+</main>
+<footer>
+<p><a href="/cong-cu/">Công cụ học tập</a> · <a href="/gioi-thieu/">Giới thiệu</a> · <a href="/lien-he/">Liên hệ</a> · <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a> · <a href="/tac-gia/">Tác giả</a></p>
+<p>Phương pháp học tập hiệu quả — viết cho học sinh THCS–THPT và sinh viên.</p>
+</footer>
+</body>
+</html>
